@@ -1,0 +1,8 @@
+let bin = "*";
+for(let i = 1; i <= 5; i += 1){
+    console.log(bin);
+    bin += "*";
+}
+for (let i = 5; i >= 1; i--) {
+    console.log("*".repeat(i)); 
+}
